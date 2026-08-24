@@ -32,7 +32,7 @@ technologies.
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=python,nodejs,java,php,laravel" />{=html}
+<img src="https://skillicons.dev/icons?i=python,nodejs,java,php,laravel" />
 
 </p>
 
@@ -40,7 +40,7 @@ technologies.
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=react,tailwind,html,css,js" />{=html}
+<img src="https://skillicons.dev/icons?i=react,tailwind,html,css,js" />
 
 </p>
 
@@ -48,7 +48,7 @@ technologies.
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,gitlab" />{=html}
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,gitlab" />
 
 </p>
 
@@ -59,6 +59,6 @@ technologies.
 <img
     src="https://github-readme-stats.vercel.app/api?username=smodou328&show_icons=true&theme=tokyonight"
     alt="Statistiques GitHub de Serigne Modou Lo"
-  />{=html}
+  />
 
 </p>
